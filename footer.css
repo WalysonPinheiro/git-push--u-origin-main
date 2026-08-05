@@ -1,0 +1,23 @@
+footer {
+    background-color: blue;
+}
+
+.div-footer {
+    background-color: blueviolet;
+    max-width: 1300px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 0 20px;
+    gap: 40px;
+}
+.section-logo {
+    flex: 2;
+}
+.section-nav {
+    flex: 1;
+}
+
+.section-rs {
+   flex: 1;
+}

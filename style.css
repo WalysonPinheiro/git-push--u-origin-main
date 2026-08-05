@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: blanchedalmond;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px solid red;
+    align-items: center;
+    height: 100px;
+}
+
+nav ul{
+    display: flex;
+    gap: 18px;
+}
+
+nav ul li {
+    border: 1px solid blueviolet;
+    list-style: none;
+    padding: 10px;
+}
+
+img {
+    border: 5px solid red;
+}
+
+nav {
+    border: 2px solid blue;
+}
+
+section {
+    border: 2px solid black;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
